@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaDigital — Digital Marketing Agency (Practice Website)</title>
+<meta name="description" content="Responsive practice website for a fictional digital marketing agency with service filter, ROI calculator and FAQ.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#">Nova<span>Digital</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="nav" id="mainNav">
+    <a href="#services">Services</a><a href="#calculator">ROI Calculator</a>
+    <a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact" class="nav-cta">Free Audit</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <p class="eyebrow">Sample / practice website — fictional agency</p>
+    <h1>Grow your business with marketing that is measured, not guessed.</h1>
+    <p class="lead">SEO, social media, paid ads and conversion-focused websites for small businesses. Every campaign in this demo is sample data, shown to practise front-end development.</p>
+    <div class="hero-actions"><a class="btn" href="#calculator">Estimate my ROI</a><a class="btn btn-ghost" href="#services">See services</a></div>
+    <div class="stats">
+      <div><strong>120+</strong><span>Sample campaigns</span></div>
+      <div><strong>3.2×</strong><span>Sample avg. return</span></div>
+      <div><strong>14 days</strong><span>Sample launch time</span></div>
+    </div>
+  </div>
+  <div class="hero-card" aria-hidden="true">
+    <h3>Sample monthly report</h3>
+    <div class="bar-row"><span>Organic traffic</span><div class="bar"><i style="width:82%"></i></div><b>+82%</b></div>
+    <div class="bar-row"><span>Leads</span><div class="bar"><i style="width:64%"></i></div><b>+64%</b></div>
+    <div class="bar-row"><span>Ad conversions</span><div class="bar"><i style="width:47%"></i></div><b>+47%</b></div>
+    <p class="muted">Fictional practice numbers only.</p>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <h2>Services</h2>
+  <p class="muted">Filter the sample service catalogue by category.</p>
+  <div class="filters" role="group" aria-label="Filter services">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="seo">SEO</button>
+    <button class="chip" data-filter="social">Social Media</button>
+    <button class="chip" data-filter="ads">Paid Ads</button>
+    <button class="chip" data-filter="web">Web &amp; AI</button>
+  </div>
+  <div class="grid" id="serviceGrid"></div>
+  <p id="noResults" class="muted hidden">No sample services in this category yet.</p>
+</section>
+
+<section id="calculator" class="section alt">
+  <h2>Marketing ROI Calculator</h2>
+  <p class="muted">A simple practice estimate. Real results depend on your market, offer and website.</p>
+  <form class="calc" id="roiForm">
+    <label>Monthly ad budget (PKR)<input type="number" id="budget" min="5000" step="1000" value="60000" required></label>
+    <label>Average order / lead value (PKR)<input type="number" id="orderValue" min="100" step="100" value="5000" required></label>
+    <label>Expected conversion rate (%)<input type="number" id="conversion" min="0.1" max="50" step="0.1" value="3" required></label>
+    <label>Average cost per click (PKR)<input type="number" id="cpc" min="1" step="1" value="60" required></label>
+    <button class="btn" type="submit">Calculate estimate</button>
+    <output id="roiResult" class="result" aria-live="polite"></output>
+  </form>
+</section>
+
+<section id="packages" class="section">
+  <h2>Sample Packages</h2>
+  <div class="grid">
+    <article class="card"><h3>Starter</h3><p class="price">PKR 35,000<span>/month</span></p><ul><li>Basic SEO setup</li><li>8 social posts</li><li>Monthly report</li></ul></article>
+    <article class="card featured"><p class="badge">Most popular (sample)</p><h3>Growth</h3><p class="price">PKR 75,000<span>/month</span></p><ul><li>SEO + content plan</li><li>16 social posts + reels</li><li>Ads management</li><li>AI chatbot setup</li></ul></article>
+    <article class="card"><h3>Scale</h3><p class="price">PKR 140,000<span>/month</span></p><ul><li>Full-funnel campaigns</li><li>Landing pages</li><li>Weekly reporting</li><li>Automation workflows</li></ul></article>
+  </div>
+</section>
+
+<section id="faq" class="section alt">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">How fast will I see results?</button><div class="faq-a"><p>Paid ads can bring traffic in days, while SEO usually needs consistent work over several months. This is general practice content, not a promise.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you build WordPress websites?</button><div class="faq-a"><p>In this sample agency, yes — WordPress and WooCommerce sites with Elementor, speed optimisation and basic SEO.</p></div></div>
+  <div class="faq-item"><button class="faq-q" aria-expanded="false">Is this a real agency?</button><div class="faq-a"><p>No. NovaDigital here is a fictional practice project. All names, prices and numbers are sample data.</p></div></div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Request a Free Sample Audit</h2>
+  <form id="contactForm" class="form" novalidate>
+    <label>Your name<input id="name" type="text" placeholder="e.g. Ahmed Khan" required></label>
+    <label>Email<input id="email" type="email" placeholder="you@example.com" required></label>
+    <label>Website<input id="website" type="url" placeholder="https://example.com"></label>
+    <label>What do you need?<textarea id="message" rows="4" placeholder="Tell us about your goals (sample form — nothing is sent)"></textarea></label>
+    <p class="error" id="formError" aria-live="polite"></p>
+    <button class="btn" type="submit">Send request</button>
+    <p class="success" id="formSuccess" aria-live="polite"></p>
+  </form>
+</section>
+
+<footer><p>© 2026 NovaDigital — fictional practice website. Sample data only; no real business, phone number or reviews.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
